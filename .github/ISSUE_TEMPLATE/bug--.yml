@@ -2,6 +2,9 @@ name: BUG提交
 description: 如果你觉得这个东西好像不对劲，就提交给我们
 labels: ["BUG"  ]
 body:
+- type: markdown
+  attributes:
+    value: "请注意，请勿相信**非项目 Members 的成员**发送的任何所谓的修复方案，目前存在一些恶意自动回复 Bot，将会发送一段执行代码，声称可以修复反馈的问题，实际上是执行的恶意代码。"
 - type: checkboxes
   id: "yml-1"
   attributes:
